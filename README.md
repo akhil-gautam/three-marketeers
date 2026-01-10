@@ -1,6 +1,8 @@
 # Three Marketeers
 
-A Claude Code plugin for creating stunning marketing websites with intentional design systems. No more generic dark mode templates — choose from 5 distinct visual identities through an interactive style discovery process.
+The complete marketing plugin suite for Claude Code. 7 specialized skills covering landing pages, competitive intelligence, SEO optimization, sales enablement, product launches, ABM campaigns, and programmatic content.
+
+**Built for:** B2B SaaS teams, marketing agencies, and e-commerce brands.
 
 ## Installation
 
@@ -10,166 +12,325 @@ A Claude Code plugin for creating stunning marketing websites with intentional d
 /plugin marketplace add akhil-gautam/three-marketeers
 ```
 
-Then browse and install the plugin using the `/plugin` menu in Claude Code.
-
 ### Manual Installation
-
-Clone the repository and add it as a local plugin:
 
 ```bash
 git clone https://github.com/akhil-gautam/three-marketeers.git
-cd three-marketeers
-```
-
-Then in Claude Code, run:
-```bash
 /plugin add /path/to/three-marketeers
 ```
 
-## Usage
+## Skills Overview
 
-Once installed, simply ask Claude to build a landing page:
+| Skill | Command | What It Does |
+|-------|---------|--------------|
+| [Landing Pages](#1-landing-pages) | `/landing-pages` | Create stunning websites with 5 design systems |
+| [Battlecards](#2-competitive-battlecards) | `/battlecards` | Generate competitive intelligence battlecards |
+| [SEO Optimizer](#3-seo--aeo-optimizer) | `/seo-optimize` | Analyze content for SEO + AI Engine Optimization |
+| [Sales Content](#4-sales-enablement-content) | `/sales-content` | Generate persona-aware sales materials |
+| [GTM Launch](#5-gtm-launch-command-center) | `/gtm-launch` | Plan and execute product launches |
+| [ABM Personalize](#6-abm-personalization-engine) | `/abm-personalize` | Create account-personalized content at scale |
+| [Programmatic SEO](#7-programmatic-seo) | `/programmatic-seo` | Generate unique pages at scale |
+
+---
+
+## 1. Landing Pages
+
+Create stunning marketing websites with intentional design systems. No more generic templates.
+
+### Usage
 
 ```
-Build me a landing page for my product
+Build me a landing page for my SaaS product
 ```
 
-Claude will automatically:
-1. Ask you 5 focused questions about mood, typography, color, animation, and visual style
-2. Score your answers to recommend the best-fit design system
-3. Apply that system's tokens rigorously to every design decision
-4. Generate production-ready code (React/Next.js, HTML/CSS, or your preferred stack)
+### How It Works
 
-## Design Systems
+1. **Style Discovery** — 5 questions determine the right aesthetic
+2. **Design System Selection** — Scores answers to recommend best-fit system
+3. **Code Generation** — Applies 50+ design tokens rigorously
+
+### Design Systems
 
 | System | Vibe | Best For |
 |--------|------|----------|
-| **Minimalist Monochrome** | Editorial luxury, high-fashion | Luxury brands, portfolios, agencies |
-| **Warm & Editorial** | Magazine sophistication | SaaS, productivity tools, content platforms |
-| **Dark Cinematic** | Tech product launch | Developer tools, premium software, gaming |
+| **Minimalist Monochrome** | Editorial luxury | Luxury brands, portfolios, agencies |
+| **Warm & Editorial** | Magazine sophistication | SaaS, productivity, content platforms |
+| **Dark Cinematic** | Tech product launch | Developer tools, premium software |
 | **Playful & Colorful** | Joyful approachability | Consumer apps, EdTech, creative tools |
-| **Brutalist Tech** | Raw authenticity | Indie hackers, open source, technical products |
-
-Each system includes complete specifications for:
-- Color palettes with CSS custom properties
-- Typography stacks and scales (display, body, mono)
-- Border radius systems
-- Shadow/depth approaches
-- Texture patterns (with production CSS)
-- Component styles (buttons, cards, inputs, links)
-- Layout strategies and container widths
-- Animation timing, easing, and techniques
-
-## Examples
-
-### Example 1: AI Startup Landing Page
-
-```
-Create a landing page for "Synth" — an AI music generation tool for independent musicians.
-
-Target audience: Bedroom producers and indie artists aged 20-35
-Mood: Mysterious, powerful, professional
-Key features: AI-powered melody generation, stem separation, style transfer
-CTA: "Start Creating Free"
-```
-
-**Likely result:** Dark Cinematic system with violet/cyan gradients, large commanding typography, and glow effects.
+| **Brutalist Tech** | Raw authenticity | Indie hackers, open source |
 
 ---
 
-### Example 2: EdTech Platform
+## 2. Competitive Battlecards
+
+Generate sales-ready competitive battlecards from competitor websites and internal context.
+
+### Usage
+
+```bash
+/battlecards Notion                    # By competitor name
+/battlecards https://competitor.com    # By URL
+/battlecards Notion Coda --batch       # Multiple competitors
+/battlecards --setup                   # Configure your product context
+```
+
+### Features
+
+- **10 customizable sections:** Overview, positioning, pricing, strengths, weaknesses, objection handling, landmines, win/loss insights
+- **Three output formats:** Markdown, styled HTML, JSON (for CRM integration)
+- **Auto-fetches:** Competitor websites, pricing pages, G2/Capterra reviews
+- **Product context:** Learn once, reuse for all battlecards
+
+### Example Output
 
 ```
-Build a landing page for "CodeBuddies" — a coding education platform for kids aged 8-14.
-
-Tone: Fun, encouraging, not intimidating
-Key sections: Hero, how it works, sample lessons, parent testimonials, pricing
-The page should make coding feel like a game, not homework.
+battlecards/
+  notion/
+    battlecard.md      # Human-readable
+    battlecard.html    # Shareable
+    battlecard.json    # For integrations
+    sources.md         # Data freshness tracking
 ```
-
-**Likely result:** Playful & Colorful system with bouncy animations, multiple accent colors, rounded corners, and friendly illustrations.
 
 ---
 
-### Example 3: Developer Tool
+## 3. SEO + AEO Optimizer
 
+Analyze content for traditional SEO and AI Engine Optimization (AEO). First-mover in optimizing for AI citations.
+
+### Usage
+
+```bash
+/seo-optimize https://example.com/blog/article   # Analyze URL
+/seo-optimize ./content/blog-post.md             # Analyze local file
+/seo-optimize ./draft.md --keyword "saas pricing" # Override keyword
 ```
-Design a landing page for "gitsnap" — an open source CLI tool that creates instant Git snapshots.
 
-Keep it minimal and technical. No marketing fluff.
-Show the CLI in action. Include installation instructions.
-Target: Senior developers who hate bloated tools.
-```
+### Dual Scoring
 
-**Likely result:** Brutalist Tech system with monospace typography, hard shadows, hyperlink blue, and zero border radius.
+| SEO Score (100pts) | AEO Score (100pts) |
+|--------------------|--------------------|
+| Title optimization | Entity clarity |
+| Meta description | Factual density |
+| Heading structure | FAQ presence |
+| Content depth | Schema markup |
+| Internal links | Source attribution |
+| Readability | Concise summaries |
+
+### Generated Improvements
+
+- Schema markup (JSON-LD) ready to paste
+- Title and meta description variants
+- FAQ section suggestions
+- Key takeaways block for AI citation
+- Content gap recommendations
 
 ---
 
-### Example 4: Design Agency Portfolio
+## 4. Sales Enablement Content
 
+Generate persona-aware sales content on-demand. Solves the "65% of content goes unused" problem.
+
+### Usage
+
+```bash
+/sales-content one-pager                     # Product one-pager
+/sales-content email-sequence --persona cto  # Email sequence for CTO
+/sales-content call-script discovery         # Discovery call script
+/sales-content objection "too expensive"     # Handle specific objection
+/sales-content demo-prep "Acme Corp"         # Account-specific prep
+/sales-content follow-up demo                # Post-meeting email
 ```
-Create a portfolio landing page for a high-end design agency.
 
-Style: Editorial, magazine-like, sophisticated
-Show 3-4 case study previews with large imagery
-Include a manifesto section about their design philosophy
-Mood: Confident but not arrogant
+### Content Types
+
+| Type | Output |
+|------|--------|
+| `one-pager` | Single-page PDF-ready product overview |
+| `email-sequence` | 3-5 email nurture/outreach sequence |
+| `call-script` | Discovery, demo, or closing scripts |
+| `objection` | Talk track for specific objections |
+| `demo-prep` | Account research + customization notes |
+| `follow-up` | Post-meeting email templates |
+
+### Persona System
+
+Define your buyer personas once, reference by name:
+
+```bash
+/sales-content --setup    # Define personas (CTO, CFO, etc.)
+/sales-content one-pager --persona cto
 ```
 
-**Likely result:** Minimalist Monochrome system with oversized serif typography, black/white palette, sharp corners, and heavy horizontal rules.
+Content adapts tone, pain points, and metrics per persona.
 
 ---
 
-### Example 5: SaaS Product
+## 5. GTM Launch Command Center
+
+Plan and execute product launches with structured checklists and content generation.
+
+### Usage
+
+```bash
+/gtm-launch new "AI Feature"           # Start new launch
+/gtm-launch new "Product X" --tier 1   # Major (Tier 1) launch
+/gtm-launch checklist                  # View/update checklist
+/gtm-launch content press-release      # Generate press release
+/gtm-launch content blog-post          # Generate blog post
+/gtm-launch status                     # Check progress
+```
+
+### Launch Tiers
+
+| Tier | Use Case | Assets |
+|------|----------|--------|
+| **Tier 1** | Major product, rebrand | Full checklist, all content |
+| **Tier 2** | Feature, campaign | Reduced checklist, blog + email |
+| **Tier 3** | Minor update | Minimal checklist, changelog |
+
+### Generated Content
+
+- Launch brief with messaging framework
+- Cross-functional checklist with owners
+- Press release draft
+- Blog post draft
+- Email announcement
+- Social posts (LinkedIn, Twitter/X)
+
+---
+
+## 6. ABM Personalization Engine
+
+Generate hyper-personalized marketing content for target accounts. Democratizes $50K+ ABM platforms.
+
+### Usage
+
+```bash
+/abm-personalize "Acme Corp"                      # Single account
+/abm-personalize target-accounts.csv              # Batch from CSV
+/abm-personalize "Acme Corp" --assets landing,email
+/abm-personalize "Acme" "Beta" --cluster "FinTech B"  # Cluster similar accounts
+```
+
+### Personalization Tiers
+
+| Tier | Depth | Volume |
+|------|-------|--------|
+| **1:1** | Deep — company-specific pain points, news, exec names | 1-10 accounts |
+| **1:few** | Medium — industry + segment specific | 10-50 accounts |
+| **1:many** | Light — industry/vertical level | 50+ accounts |
+
+### Generated Assets
+
+- Personalized landing page copy
+- Personalized email sequences
+- Personalized ad copy variants
+- Auto-generated account research brief
+
+---
+
+## 7. Programmatic SEO
+
+Generate unique, high-quality content at scale. Avoids the "thin content" trap that gets 98% of programmatic attempts deindexed.
+
+### Usage
+
+```bash
+/programmatic-seo template integration           # Create template
+/programmatic-seo generate integration data.csv  # Generate pages
+/programmatic-seo preview integration "Salesforce"
+/programmatic-seo audit ./pages/integrations/    # Check uniqueness
+```
+
+### Template Types
+
+| Type | Use Case | Example |
+|------|----------|---------|
+| `location` | "{Product} in {City}" | Local SEO pages |
+| `integration` | "{Product} + {Tool}" | Integration directory |
+| `use-case` | "{Product} for {Use Case}" | Use case pages |
+| `comparison` | "{Product} vs {Competitor}" | Comparison pages |
+
+### Quality Enforcement
+
+- **Uniqueness scoring** — Flags pages >40% similar
+- **Minimum depth** — Word count requirements per section
+- **Auto schema** — JSON-LD generated for each page
+- **Audit command** — Check existing pages for issues
+
+---
+
+## Context Sharing
+
+Skills share context to avoid duplicate setup:
 
 ```
-Build a landing page for "Harvest" — a time tracking tool for freelancers and small teams.
-
-Warm and inviting, not cold or corporate
-Key features: Simple timer, invoicing, reports
-Show social proof from real freelancers
-Pricing section with 3 tiers
+.battlecards/context.json    ← Product info (name, differentiators)
+.sales-content/context.json  ← Personas, objections, case studies
+.abm/config.json             ← Base messaging for personalization
 ```
 
-**Likely result:** Warm & Editorial system with cream backgrounds, burnt orange accents, serif headlines, and soft shadows.
+Run `/battlecards --setup` first — other skills inherit from it.
 
-## What Makes This Different
+---
 
-**Before:** Claude generates the same dark gradient template for every landing page.
+## Output Structure
 
-**After:**
-- 5 questions determine the right aesthetic
-- Each design system has 50+ specific tokens
-- Typography, colors, shadows, animations — all defined
-- The constraint becomes the creativity
+```
+your-project/
+  battlecards/
+    {competitor}/
+  seo-reports/
+    {content-slug}/
+  sales-content/
+    one-pagers/
+    emails/
+    scripts/
+  launches/
+    {launch-slug}/
+  abm/
+    {account-slug}/
+```
 
-## The 5 Style Discovery Questions
+---
 
-1. **First Impression** — What feeling should hit visitors in the first 3 seconds?
-2. **Typography Character** — Classic serifs, modern sans, monospace, or rounded?
-3. **Color Philosophy** — Monochrome, warm neutrals, dark gradients, vibrant, or raw contrast?
-4. **Animation & Motion** — Subtle, elegant, cinematic, bouncy, or mechanical?
-5. **Visual Complexity** — Stark simplicity, soft textures, layered depth, rich illustrations, or exposed grids?
+## Why This Suite?
 
-Each answer awards points to 1-2 design systems. The highest score wins.
+### Market Research Backed
 
-## Technical Details
+Built from analysis of:
+- Marketing automation market ($7.2B → $16B by 2030, 12-15% CAGR)
+- Sales enablement statistics (65% content unused, 400+ hrs/year wasted searching)
+- SEO shifts (AI Overviews reducing clicks 30%+, 33% of search now AI agents)
+- ABM challenges ($50K+ platforms, personalization at scale impossible)
 
-- **Output:** Production-ready React/Next.js, HTML/CSS/JS, or your preferred stack
-- **Performance:** 60fps animations, optimized assets
-- **Accessibility:** WCAG compliant, keyboard navigation, screen reader friendly
-- **Responsive:** Mobile-first, tested across breakpoints
-- **SEO:** Semantic HTML, meta tags, structured data ready
+### Gaps Filled
+
+| Pain Point | Plugin Solution |
+|------------|-----------------|
+| PMMs spend hours on manual competitor research | `/battlecards` |
+| AI Overviews reducing organic traffic | `/seo-optimize` with AEO scoring |
+| 65% of sales content goes unused | `/sales-content` with persona-awareness |
+| Launch alignment is #1 GTM failure point | `/gtm-launch` with checklists |
+| ABM personalization requires $50K+ tools | `/abm-personalize` |
+| 98% of programmatic SEO gets deindexed | `/programmatic-seo` with uniqueness |
+
+---
 
 ## Contributing
 
-Found a bug? Want to add a new design system? PRs welcome.
+PRs welcome! Each skill is a standalone SKILL.md file:
 
-```bash
-git clone https://github.com/akhil-gautam/three-marketeers.git
-cd three-marketeers
-# Make your changes to skills/landing-pages/SKILL.md
-# Submit a PR
+```
+skills/
+  landing-pages/SKILL.md
+  battlecards/SKILL.md
+  seo-optimize/SKILL.md
+  sales-content/SKILL.md
+  gtm-launch/SKILL.md
+  abm-personalize/SKILL.md
+  programmatic-seo/SKILL.md
 ```
 
 ## License
