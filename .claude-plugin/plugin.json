@@ -1,0 +1,9 @@
+{
+  "name": "three-marketeers",
+  "description": "Claude Code plugin for creating stunning marketing websites with intentional design systems.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Akhil Gautam",
+    "email": "akhilgautam123@gmail.com"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "name": "three-marketeers",
+  "owner": {
+    "name": "Akhil Gautam",
+    "email": "akhilgautam123@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "landing-pages",
+      "source": "./",
+      "description": "Create stunning marketing websites with 5 intentional design systems. Interactive style discovery guides you to the right aesthetic.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Akhil Gautam"
+      }
+    },
+    {
+      "name": "battlecards",
+      "source": "./",
+      "description": "Generate competitive battlecards from competitor websites and internal context. Outputs in Markdown, HTML, and JSON formats for sales enablement.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Akhil Gautam"
+      }
+    },
+    {
+      "name": "seo-optimize",
+      "source": "./",
+      "description": "Analyze content for SEO and AI Engine Optimization (AEO). Get scores, recommendations, and ready-to-use improvements including schema markup.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Akhil Gautam"
+      }
+    },
+    {
+      "name": "sales-content",
+      "source": "./",
+      "description": "Generate persona-aware sales enablement content: one-pagers, email sequences, call scripts, objection handling, and meeting prep.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Akhil Gautam"
+      }
+    },
+    {
+      "name": "gtm-launch",
+      "source": "./",
+      "description": "Plan and execute product launches with tiered checklists, messaging frameworks, and content drafts. Supports Tier 1-3 launches.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Akhil Gautam"
+      }
+    },
+    {
+      "name": "abm-personalize",
+      "source": "./",
+      "description": "Generate account-personalized marketing content at scale. Creates personalized landing pages, emails, and ads using automatic account research.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Akhil Gautam"
+      }
+    },
+    {
+      "name": "programmatic-seo",
+      "source": "./",
+      "description": "Generate unique, high-quality content at scale for programmatic SEO. Avoids thin content penalties with genuinely unique pages.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Akhil Gautam"
+      }
+    }
+  ]
+}
